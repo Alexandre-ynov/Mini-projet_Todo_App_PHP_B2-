@@ -1,0 +1,22 @@
+# Ne pas versionner les fichiers de configuration sensibles
+config/config.php
+
+# Dossiers de l'IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+
+# Dossiers temporaires
+tmp/
+temp/
+cache/
+
+# Dépendances (si utilisation de Composer plus tard)
+vendor/
+composer.lock
